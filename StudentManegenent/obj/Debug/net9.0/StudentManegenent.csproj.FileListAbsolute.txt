@@ -1,0 +1,14 @@
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\bin\Debug\net9.0\StudentManegenent.exe
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\bin\Debug\net9.0\StudentManegenent.deps.json
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\bin\Debug\net9.0\StudentManegenent.runtimeconfig.json
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\bin\Debug\net9.0\StudentManegenent.dll
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\bin\Debug\net9.0\StudentManegenent.pdb
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.AssemblyInfoInputs.cache
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.AssemblyInfo.cs
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.csproj.CoreCompileInputs.cache
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.dll
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\refint\StudentManegenent.dll
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.pdb
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\StudentManegenent.genruntimeconfig.cache
+C:\Users\adity\OneDrive\Desktop\Student App\StudentManegenent\obj\Debug\net9.0\ref\StudentManegenent.dll
